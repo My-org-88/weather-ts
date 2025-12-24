@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css?family=Open+Sans');
+@import "tailwindcss";
 
 
 body {
-  font-family: "Open Sans", serif;
+    font-family: "Open Sans", serif;
 }

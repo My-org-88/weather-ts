@@ -13,7 +13,7 @@ const Weather = () => {
             <p>Location: {weatherInfo.country}, {weatherInfo.city}</p>
             <p>Temp: {weatherInfo.temp}</p>
             <p>Pressure: {weatherInfo.pressure}</p>
-            <p>Sunset: {weatherInfo.sunset}</p>
+            <p>Sunset: {new Date(weatherInfo.sunset).toLocaleTimeString()}</p>
         </div>
     )
 }
